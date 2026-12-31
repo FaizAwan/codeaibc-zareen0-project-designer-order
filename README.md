@@ -1,2 +1,5 @@
-# codeaibc-zareen0-project-designer-order
-Blank HTML project by Zareen
+# Blank HTML project
+
+Built by **Zareen** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/zareen0/project-designer-order/
